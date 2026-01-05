@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<coverage generated="1767577402201" clover="3.2.0">
+  <project timestamp="1767577402201" name="All files">
+    <metrics statements="7" coveredstatements="6" conditionals="3" coveredconditionals="3" methods="7" coveredmethods="5" elements="17" coveredelements="14" complexity="0" loc="7" ncloc="7" packages="3" files="3" classes="3"/>
+    <package name="components">
+      <metrics statements="1" coveredstatements="1" conditionals="2" coveredconditionals="2" methods="1" coveredmethods="1"/>
+      <file name="Greeting.jsx" path="/Users/ankushhh28/Desktop/testing/unit-testing-react/src/components/Greeting.jsx">
+        <metrics statements="1" coveredstatements="1" conditionals="2" coveredconditionals="2" methods="1" coveredmethods="1"/>
+        <line num="4" count="2" type="cond" truecount="2" falsecount="0"/>
+      </file>
+    </package>
+    <package name="components.Counter">
+      <metrics statements="2" coveredstatements="2" conditionals="0" coveredconditionals="0" methods="1" coveredmethods="1"/>
+      <file name="Counter.jsx" path="/Users/ankushhh28/Desktop/testing/unit-testing-react/src/components/Counter/Counter.jsx">
+        <metrics statements="2" coveredstatements="2" conditionals="0" coveredconditionals="0" methods="1" coveredmethods="1"/>
+        <line num="4" count="3" type="stmt"/>
+        <line num="5" count="3" type="stmt"/>
+      </file>
+    </package>
+    <package name="hooks">
+      <metrics statements="4" coveredstatements="3" conditionals="1" coveredconditionals="1" methods="5" coveredmethods="3"/>
+      <file name="useCounter.js" path="/Users/ankushhh28/Desktop/testing/unit-testing-react/src/hooks/useCounter.js">
+        <metrics statements="4" coveredstatements="3" conditionals="1" coveredconditionals="1" methods="5" coveredmethods="3"/>
+        <line num="4" count="3" type="stmt"/>
+        <line num="7" count="2" type="stmt"/>
+        <line num="11" count="0" type="stmt"/>
+        <line num="14" count="3" type="stmt"/>
+      </file>
+    </package>
+  </project>
+</coverage>
